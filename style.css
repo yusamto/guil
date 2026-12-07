@@ -1,0 +1,30 @@
+:root{--bg:#f6f7f9;--card:#fff;--text:#16181d;--muted:#667085;--accent:#f97316;--border:#e4e7ec}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--card:#181b22;--text:#eceef2;--muted:#98a2b3;--border:#272b35}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+.top{position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;padding:12px 20px;background:var(--card);border-bottom:1px solid var(--border)}
+.logo{font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}
+input,select,button{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+#search{flex:1;min-width:0}
+button{cursor:pointer}button:hover{border-color:var(--accent)}
+main{max-width:1200px;margin:0 auto;padding:20px}
+.player-section{margin-bottom:28px}
+.player-wrap{background:#000;border-radius:12px;overflow:hidden;aspect-ratio:16/9}
+video{width:100%;height:100%;display:block;background:#000}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0}
+.controls label{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:14px}
+h1{font-size:1.4rem;margin:8px 0 4px}
+.meta,.status{color:var(--muted)}
+.error{color:#d92d20}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;text-align:left;padding:0;display:block;width:100%}
+.card:hover,.card:focus-visible{border-color:var(--accent);outline:none}
+.thumb{position:relative;aspect-ratio:16/9;background:#222}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.75);color:#fff;font-size:12px;padding:2px 6px;border-radius:6px}
+.info{padding:10px 12px}
+.info h3{margin:0 0 4px;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.info p{margin:0;color:var(--muted);font-size:13px}
+.card.active{border-color:var(--accent)}
+footer{text-align:center;color:var(--muted);padding:24px}
+@media (max-width:600px){.top{flex-wrap:wrap}#search{order:3;flex-basis:100%}}
